@@ -10,6 +10,7 @@ file
 reader := NeoCSVReader on: file.
 
 reader
+	"Next three lines are examples of converting fields to specific types; skip them if raw strings are okay"
 	emptyFieldValue: ''; "instead of nil"
 	addIgnoredField;
 	addField;
